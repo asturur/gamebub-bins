@@ -1,0 +1,11 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "JTFRAME.KIWI",
+    "name": "JTKIWI",
+    "author": "Jotego"
+  },
+  "bitstreams": [
+    {"target": "gamebub_rev4", "filename": "jtkiwi.bit"}
+  ]
+}

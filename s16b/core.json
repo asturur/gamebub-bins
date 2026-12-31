@@ -1,0 +1,11 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "JTFRAME.S16B",
+    "name": "JTS16B",
+    "author": "Jotego"
+  },
+  "bitstreams": [
+    {"target": "gamebub_rev4", "filename": "jts16b.bit"}
+  ]
+}

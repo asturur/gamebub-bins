@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "id": 0,
+      "label": "Arcade ROM",
+      "extensions": ["rom"],
+      "user_selected": true,
+      "read_only": true,
+      "optional": false,
+      "address": "0x10000000",
+      "max_size": "0x24220",
+      "max_transfer_speed": 2000
+    },
+    {
+      "id": 2,
+      "label": "DIP switches",
+      "extensions": ["dip"],
+      "dependent_on_0": true,
+      "read_only": true,
+      "optional": true,
+      "address": "0x14000000",
+      "max_size": "0x8",
+      "max_transfer_speed": 2000
+    }
+  ]
+}

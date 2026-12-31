@@ -1,0 +1,6 @@
+.DS_Store
+*.rom
+*.RAM
+*.dip
+*.mod
+*.zip
